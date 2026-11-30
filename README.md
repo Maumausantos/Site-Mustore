@@ -4,6 +4,7 @@ Projeto desenvolvido para praticar HTML e CSS.
 Tecnologias utilizadas
 HTML5
 CSS3
+JavaScript
 Funcionalidades
 Layout moderno
 Estrutura responsiva
